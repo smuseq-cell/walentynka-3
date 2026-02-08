@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<title>💕Walentynka💕</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<style>
+body{
+  margin:0;
+  font-family:Merriweather;
+  background-color:#e99aa8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  text-align:center;
+}
+
+.box{
+  background:#fff0f5;
+  padding:25px;
+  border-radius:18px;
+  width:90%;
+  max-width:420px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+button{
+  width:100%;
+  padding:14px;
+  margin-top:10px;
+  border:none;
+  border-radius:12px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+#tak{background:#ff4d88;color:white;}
+#nie{background:#ddd;}
+
+#h,#tekst{display:none;}
+
+img{
+  width:100%;
+  height:100%;
+  border-radius:18px;
+  margin-top:20px;
+}
+
+.nowastrona{
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+  text-align:center;
+  padding:20px;
+  background:#e99aa8;
+  color:white;
+}
+
+.nowastrona h1{
+  font-size:2em;
+  margin-bottom:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="div1">
+
+  <div id="q">
+  <img src="https://i.pinimg.com/736x/0a/8c/86/0a8c86ef8324bab8614234b0c50acae6.jpg">
+    <h3 id="pyt"></h3>
+    <button id="tak">TAK 🥰</button>
+    <button id="nie">Nie 😔</button>
+  </div>
+
+</div>
+
+<div class="nowastrona" id="kon">
+  <h1>Wiedziałem że się zgodzisz! ❤️</h1>
+  <img src="https://i.pinimg.com/originals/e6/34/8a/e6348a72b8b1be52f3ef17ab5db8ba5d.gif" alt="tu jest obraz">
+</div>
+
+<script>
+const rozi = "Rozalia";
+
+const pyt = document.getElementById('pyt');
+const q = document.getElementById('q');
+const tak = document.getElementById('tak');
+const nie = document.getElementById('nie');
+const div1 = document.getElementById('div1');
+const kon = document.getElementById('kon');
+
+pyt.innerText = rozi + ", będziesz moją walentynką?";
+
+
+let s = 1;
+nie.onclick = () => {
+  s += 0.2;
+  tak.style.transform = "scale(" + s + ")";
+};
+
+
+tak.onclick = () => {
+  div1.style.display = "none";
+  kon.style.display = "flex";
+};
+</script>
+
+</body>
+</html>
